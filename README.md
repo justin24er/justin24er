@@ -29,7 +29,9 @@
 <br clear="both"/>
 
 <!-- ================= ANIMATION + TECH STACK ================= -->
-<img src="./assets/PC Coding and Dislay app Mobile.svg" align="left" width="480" alt="github-animation" hspace="0" vspace="0"/>
+<a href="https://github.com/justin24er">
+  <img src="./assets/PC Coding and Dislay app Mobile.svg" align="left" width="480" alt="github-animation" hspace="0" vspace="0"/>
+</a>
 
 <div align="right">
 
