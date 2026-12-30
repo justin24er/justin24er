@@ -36,19 +36,19 @@
 <div align="right">
 
 <strong>Languages & Runtime</strong><br/>
-<img src="https://skillicons.dev/icons?i=space,ts,py,nodejs&theme=dark"/><br/>
+<img src="https://skillicons.dev/icons?i=space,js,ts,py,nodejs&theme=dark"/><br/>
 
 <strong>Frontend</strong><br/>
 <img src="https://skillicons.dev/icons?i=space,react,nextjs,html,css,tailwind&theme=dark"/><br/>
 
 <strong>Backend & Data</strong><br/>
-<img src="https://skillicons.dev/icons?i=space,nodejs,postgres,prisma,nextjs&theme=dark"/><br/>
+<img src="https://skillicons.dev/icons?i=space,nodejs,postgres,prisma,express&theme=dark"/><br/>
 
 <strong>AI / ML</strong><br/>
 <img src="https://skillicons.dev/icons?i=space,r,tensorflow,pytorch,opencv,matlab&theme=dark"/><br/>
 
 <strong>Tools</strong><br/>
-<img src="https://skillicons.dev/icons?i=space,git,github,vscode,neovim,docker&theme=dark"/><br/>
+<img src="https://skillicons.dev/icons?i=space,figma,git,vscode,vim,docker&theme=dark"/><br/>
 
 </div>
 
